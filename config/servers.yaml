@@ -1,0 +1,16 @@
+servers:
+  budget:
+    transport: stdio
+    command: uv
+    args:
+      - run
+      - python
+      - -m
+      - mcp_hub.servers.budget_server.main
+    cwd: .
+    env:
+      MCP_HUB_DATA_DIR: "/home/kunal/.local/share/mcp-hub/budget"
+
+  expense:
+    transport: streamable-http
+    url: https://successful-lime-worm.fastmcp.app/mcp/

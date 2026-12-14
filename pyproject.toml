@@ -1,0 +1,28 @@
+[project]
+name = "mcp-hub"
+version = "0.1.0"
+description = "Multi-server MCP client and personal finance platform"
+readme = "README.md"
+authors = [
+    { name = "Kunal719", email = "kunalsrivastav719@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "fastmcp>=4.1.6",
+    "langchain-openai>=1.8.8",
+    "langgraph>=1.3.0",
+    "langgraph-checkpoint-postgres>=3.3.0",
+    "langsmith>=0.16.10",
+    "psycopg[binary,pool]>=3.3.10",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.3",
+    "streamlit>=1.66.1",
+]
+
+[project.scripts]
+mcp-hub = "mcp_hub:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
